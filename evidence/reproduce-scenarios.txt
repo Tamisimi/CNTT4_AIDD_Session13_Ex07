@@ -1,0 +1,7 @@
+=== KỊCH BẢN 1: Đúng 2 bước trong docs/incident.md (Lịch lẻ trước, lịch lặp sau) ===
+Bước 1 (Minh đặt lịch lẻ 2027-03-29 09:00-10:00 Phòng Sen): {"status":201,"body":{"ok":true}}
+Bước 2 (Hà đặt lịch lặp 3 tuần từ 2027-03-22 09:00-10:00 Phòng Sen): {"status":201,"body":{"ok":true,"createdCount":3,"seriesId":"0c16458a-f460-4a99-ae51-9a4d7aa325b7","dates":["2027-03-22","2027-03-29","2027-04-05"]}}
+
+=== KỊCH BẢN 2: Đổi thứ tự (Lịch lặp trước, lịch lẻ sau) ===
+Bước 1 (Đặt lịch lặp 3 tuần từ 2027-04-12 09:00-10:00 Phòng Sen): {"status":201,"body":{"ok":true,"createdCount":3,"seriesId":"db3c100c-bbed-4268-bc1b-06f86e92b4b2","dates":["2027-04-12","2027-04-19","2027-04-26"]}}
+Bước 2 (Đặt lịch lẻ 2027-04-19 09:00-10:00 Phòng Sen): {"status":409,"body":{"error":"Phòng đã có người đặt trong giờ này"}}
